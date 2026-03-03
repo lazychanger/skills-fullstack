@@ -36,6 +36,36 @@ other agents to discover the skill data.
 
 ## Getting Started
 
+> **Quick launch:** you can start using the skill infrastructure with the
+> following one‑liner:
+>
+> ```bash
+> npx openskills    # launch the interactive skill CLI
+> npx skills        # alias for the same command
+> ```
+>
+> Both commands are equivalent and will guide you through the initial project
+> registration and subsequent phase actions.
+>
+> ### Installing this skill
+>
+> To add the `fullstack-dev` skill from this repository to another project,
+> run:
+>
+> ```bash
+> npx openskills install lazychanger/skills-fullstack
+> # or use the built‑in alias:
+> npx skills install lazychanger/skills-fullstack
+> ```
+>
+> This fetches the latest metadata and templates from the repository and makes
+> the skill available in the target project. You can also specify a Git URL or
+> local path if needed.
+
+1. **Initialize a project** by running Phase 0 according to
+   `references/phase-0-project-init.md`. This will scaffold the directory
+   structure, collect baseline information, and register the skill.
+
 1. **Initialize a project** by running Phase 0 according to
    `references/phase-0-project-init.md`. This will scaffold the directory
    structure, collect baseline information, and register the skill.
